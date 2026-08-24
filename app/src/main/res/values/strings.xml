@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">DAF</string>
+
+    <string name="notification_title">DAF aktiv</string>
+
+    <string name="status_active">Aktiv</string>
+    <string name="status_inactive">Inaktiv</string>
+    <string name="button_activate">Aktivieren</string>
+    <string name="button_deactivate">Deaktivieren</string>
+
+    <string name="section_delay">Verzögerung</string>
+    <string name="section_input_volume">Eingangslautstärke</string>
+    <string name="section_output_volume">Ausgangslautstärke</string>
+    <string name="section_language">Sprache</string>
+
+    <string name="delay_unit_ms">ms</string>
+    <string name="delay_field_label">Verzögerung in ms</string>
+
+    <string name="permission_denied">Ohne Mikrofon-Berechtigung geht\'s nicht.</string>
+
+    <string name="language_system">System</string>
+    <string name="language_de">Deutsch</string>
+    <string name="language_en">Englisch</string>
+    <string name="language_tr">Türkisch</string>
+</resources>

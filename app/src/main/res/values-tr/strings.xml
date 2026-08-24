@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">DAF</string>
+
+    <string name="notification_title">DAF etkin</string>
+
+    <string name="status_active">Etkin</string>
+    <string name="status_inactive">Devre dışı</string>
+    <string name="button_activate">Etkinleştir</string>
+    <string name="button_deactivate">Devre dışı bırak</string>
+
+    <string name="section_delay">Gecikme</string>
+    <string name="section_input_volume">Giriş Ses Düzeyi</string>
+    <string name="section_output_volume">Çıkış Ses Düzeyi</string>
+    <string name="section_language">Dil</string>
+
+    <string name="delay_unit_ms">ms</string>
+    <string name="delay_field_label">Gecikme (ms)</string>
+
+    <string name="permission_denied">Mikrofon izni olmadan çalışmaz.</string>
+
+    <string name="language_system">Sistem</string>
+    <string name="language_de">Almanca</string>
+    <string name="language_en">İngilizce</string>
+    <string name="language_tr">Türkçe</string>
+</resources>
