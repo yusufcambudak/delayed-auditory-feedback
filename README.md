@@ -19,8 +19,8 @@ Lade die neueste APK von der [Releases-Seite](../../releases) herunter und insta
 ### Aus dem Quellcode
 
 ```bash
-git clone https://github.com/yusufcambudak/<REPO-NAME>.git
-cd <REPO-NAME>
+git clone https://github.com/yusufcambudak/delayed-auditory-feedback.git
+cd delayes-auditory-feedback
 ./gradlew assembleDebug
 ```
 Die APK liegt danach unter `app/build/outputs/apk/debug/app-debug.apk`.
